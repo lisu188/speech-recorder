@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "pl.lisu188.speechrecorder"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "pl.lisu188.speechrecorder"
